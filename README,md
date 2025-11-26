@@ -1,0 +1,81 @@
+# Docker Assignment – Basic Linux Commands in Dockerfile
+
+ 1. Five DevOps Concepts
+
+### **1. CI/CD (Continuous Integration & Continuous Deployment)**
+This is the process of automatically building, testing, and deploying applications. It reduces manual work and makes software delivery faster.
+
+### **2. Version Control (Git)**
+Git helps track all code changes, collaborate with teams, and revert mistakes easily.
+
+### **3. Containerization (Docker)**
+Docker packages applications with all dependencies so they run the same everywhere — on any machine or cloud.
+
+### **4. Infrastructure as Code (IaC)**
+Managing servers and infrastructure using code instead of manual setup. Tools commonly used: Terraform, Ansible, CloudFormation.
+
+### **5. Monitoring & Logging**
+Tracks the performance, errors, and behavior of applications. Helps in debugging and improving system reliability.
+
+---
+
+ 2. Steps and Commands I Used to Complete This Assignment
+
+### **Step 1: Created a new folder for the project**
+
+### **Step 2: Created the Dockerfile**
+The Dockerfile contains installation of basic Linux commands.
+
+### **Step 3: Built the Docker image**
+
+### **Step 4: Ran the Docker container**
+
+### **Step 5: Initialized Git**
+
+### **Step 6: Created GitHub repository and added remote**
+
+### **Step 7: Pushed all files to GitHub**
+
+---
+
+## ✅ 3. How This Assignment Helps Me Learn DevOps, Linux, Git & Docker
+
+### **🔹 DevOps**
+I learned how different DevOps tools (Git, Docker, Linux) come together in a real workflow.
+
+### **🔹 Linux**
+By writing the Dockerfile, I practiced important Linux commands:
+- `mkdir`
+- `apt-get update`
+- `apt-get install`
+- `echo`
+- `ls`
+- `cat`
+
+### **🔹 Git**
+I learned how to:
+- Initialize a Git repo  
+- Commit changes  
+- Push code to GitHub  
+
+This builds version control skills used everywhere in DevOps.
+
+### **🔹 Docker**
+I learned:
+- How to write a Dockerfile  
+- Build a Docker image  
+- Run a container  
+
+This teaches containerization, which is a core DevOps concept.
+
+---
+
+## 📌 **Summary**
+This assignment helped me understand:
+- Basics of Linux  
+- How Docker images and containers work  
+- How Git tracks and uploads code  
+- Essential DevOps concepts  
+
+It connects all key DevOps tools in one simple project.
+
